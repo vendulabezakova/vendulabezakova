@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Vendula 👋
 
-<!--
-**vendulabezakova/vendulabezakova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web specialist** from Brno, Czech Republic. I take care of websites from content to code and keep them fast, findable and easy to use, with SEO, analytics and UX in mind.
 
-Here are some ideas to get you started:
+🌐 Portfolio: [vendulabezakova.cz](https://vendulabezakova.cz/)
+💼 LinkedIn: [vendula-bezakova](https://www.linkedin.com/in/vendula-bezakova/)
+✉️ Email: vendula.bezakova@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- **Front-end:** HTML, CSS, Sass, JavaScript, accessibility, performance
+- **CMS:** WordPress, ACF, Polylang
+- **SEO & analytics:** Google Search Console, GA4
+- **UX:** UX research, wireframes, usability testing, Figma
+- **Backend basics:** Python, Django
+
+## Selected projects
+
+- [**BivouacHunter**](https://github.com/vendulabezakova/bivouachunter): app for finding safe bivouac spots (Django, Leaflet, UX), with a [case study](https://vendulabezakova.github.io/BivouacHunter-CaseStudy/)
+- [**mapa-slasti**](https://github.com/vendulabezakova/mapa-slasti): website for the Sexy Silver exhibition, bilingual, built with plain HTML/CSS/JS
+- [**oudeep**](https://github.com/vendulabezakova/oudeep): WordPress redesign for a strengths coach, with ACF and multilingual setup
+- [**vendula-bezakova**](https://github.com/vendulabezakova/vendula-bezakova): my portfolio site
+
+## Currently
+
+Looking for new web projects and learning something new every week.
