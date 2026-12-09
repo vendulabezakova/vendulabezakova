@@ -23,4 +23,4 @@
 
 ## Currently
 
-Looking for new web projects and learning something new every week.
+Volunteering on a website redesign for a non-profit project (pro bono) and looking for new web projects and learning something new every week.
