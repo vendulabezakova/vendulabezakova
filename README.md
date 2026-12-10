@@ -9,9 +9,9 @@
 ## What I work with
 
 - **Front-end:** HTML, CSS, Sass, JavaScript, accessibility, performance
-- **CMS:** WordPress, ACF, Polylang
+- **CMS:** WordPress (ACF, Polylang)
 - **SEO & analytics:** Google Search Console, GA4
-- **UX:** UX research, wireframes, usability testing, Figma
+- **UX:** UX research, wireframes, usability testing
 - **Backend basics:** Python, Django
 
 ## Selected projects
